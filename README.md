@@ -62,4 +62,15 @@ Durante este projeto pretendo praticar:
 
 Este projeto faz parte do meu processo de aprendizagem em desenvolvimento web. Pretendo atualizá-lo constantemente conforme aprendo novas tecnologias e boas práticas.
 
+## 🤖 Uso de Inteligência Artificial
+
+Durante o desenvolvimento deste projeto utilizo ferramentas de Inteligência Artificial como apoio aos estudos e ao desenvolvimento, incluindo:
+
+- Explicação de conceitos de HTML, CSS e JavaScript;
+- Revisão e melhoria de trechos de código;
+- Brainstorm de ideias para layout e funcionalidades;
+- Identificação de possíveis bugs;
+- Esclarecimento de dúvidas durante o processo de aprendizagem.
+
+Todo o código é revisado, adaptado e compreendido antes de ser incorporado ao projeto.
 Feedbacks e sugestões são sempre bem-vindos.
