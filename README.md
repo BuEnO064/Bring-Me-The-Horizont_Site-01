@@ -66,7 +66,7 @@ Este projeto faz parte do meu processo de aprendizagem em desenvolvimento web. P
 
 Durante o desenvolvimento deste projeto utilizo ferramentas de Inteligência Artificial como apoio aos estudos e ao desenvolvimento, incluindo:
 
-- Explicação de conceitos de HTML, CSS e JavaScript;
+- Explicação de conceitos de HTML e CSS;
 - Revisão e melhoria de trechos de código;
 - Brainstorm de ideias para layout e funcionalidades;
 - Identificação de possíveis bugs;
