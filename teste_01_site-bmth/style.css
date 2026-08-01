@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap");
+
+:root {
+  --brand-color: #ad1d009c;
+
+  --dark-10: #121214;
+  --dark-20: #17171a;
+  --dark-30: #202024;
+  --dark-40: #252529;
+
+  --gray: #afabb6;
+  --white: #c6c2c2;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Sombra com brilho vermelho nos títulos principais */
+h1, h2 {
+  text-shadow: 0 0 10px rgba(173, 29, 0, 0.6);
+  letter-spacing: 1px;
+}
+
+/* Aplica as cores principais na página */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--dark-10); /* Fundo quase preto */
+  color: var(--white);              /* Texto principal branco */
+  margin: 0;
+  padding: 20px;                    /* Dá um espaço nas bordas da tela */
+}
+
+/* Estilizando os Títulos */
+h1, h2, h3 {
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--brand-color);        /* Deixa os títulos com a cor de destaque (coral) */
+}
+
+/* Estilizando o Cabeçalho */
+header {
+  text-align: center;               /* Centraliza o título principal */
+  padding: 40px 0;
+  background-color: var(--dark-20); /* Um fundo ligeiramente mais claro que o fundo geral */
+  border-radius: 8px;               /* Arredonda os cantos do cabeçalho */
+  margin-bottom: 30px;              /* Separa o cabeçalho do conteúdo de baixo */
+}
+
+header p {
+  color: var(--gray);               /* Deixa o texto de boas-vindas cinza */
+}
+
+.hero-image {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  animation: hero-float 4s ease-in-out infinite;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.02);
+}
+
+@keyframes hero-float {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.01);
+  }
+}
+
+/* Estilizando os parágrafos do texto */
+p {
+  color: var(--gray);               /* Texto cinza para não cansar os olhos */
+  line-height: 1.6;                 /* Melhora o espaçamento entre as linhas */
+  font-size: 1.1rem;
+}
+
+a:link, 
+a:visited {
+    text-decoration: none; /* Remove sublinhado em links normais e visitados */
+}
+
+a:hover, 
+a:active {
+    text-decoration: underline; /* Exemplo: sublinhar apenas ao passar o mouse */
+}
+
+
+/* Estilizando as listas (Discografia e Influências) */
+ul {
+  background-color: var(--dark-30); /* Cria uma caixinha com fundo cinza-escuro para as listas */
+  padding: 20px 40px;
+  border-radius: 8px;
+  list-style-type: square;          /* Muda a bolinha da lista para um quadradinho */
+}
+
+li {
+  color: var(--white);
+  margin-bottom: 10px;              /* Dá espaço entre um item e outro */
+}
+
+/* Estilizando o Rodapé */
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  color: var(--gray);
+  border-top: 1px solid var(--dark-40); /* Uma linha sutil separando o final */
+}
+/* Organiza a discografia em grupos de duas colunas */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+.album-card {
+  background: rgba(32, 32, 36, 0.6); /* Transparência suave */
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.album-card {
+  background: linear-gradient(145deg, var(--dark-30), var(--dark-20));
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Borda iluminada ao passar o mouse nos cards dos álbuns */
+.album-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--brand-color);
+  box-shadow: 0 0 20px rgba(173, 29, 0, 0.4);
+}
+
+.album-card section {
+  margin-bottom: 0;
+  color: var(--white);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.album-card img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  border-radius: 10px;
+  align-self: center;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+ul {
+  background-color: transparent;
+  padding: 0;
+  list-style: none; /* Remove o quadradinho padrão */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+li {
+  background-color: var(--dark-30);
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid var(--brand-color); /* Linha vermelha no canto esquerdo */
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .album-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .album-card {
+    padding: 16px;
+  }
+}
